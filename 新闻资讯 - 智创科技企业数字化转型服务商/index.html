@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>智创科技 - 企业数字化转型服务商</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            /* ==================== 模块一：文字控制 ==================== */
+            /* 实验任务1-1：设置页面基础字体为"Microsoft YaHei"和"SimSun"备用 */
+            /* 提示：使用font-family属性，多个字体用逗号分隔 */
+            /* 【请在此处填写代码】 */
+			font-family: "Microsoft YaHei","SimSun";
+            /* 实验任务1-2：设置页面基础文字大小为12px */
+            /* 【请在此处填写代码】 */
+			font-size: 12px;
+            /* 实验任务1-3：设置页面基础文字颜色为#333 */
+            /* 【请在此处填写代码】 */
+			color: #333;
+            background-color: #f5f5f5;
+        }
+        
+        /* ==================== 顶部工具栏：文字 + 超链接 ==================== */
+        .top-bar {
+            width: 100%;
+            height: 30px;
+            /* 实验任务2-1：设置背景颜色为#0066cc */
+            /* 【请在此处填写代码】 */
+			background-color: #0066cc;
+            border-bottom: 1px solid #0055aa;
+            /* 实验任务2-2：设置文字大小为12px */
+            /* 【请在此处填写代码】 */
+			font-size: 12px;
+        }
+        
+        .top-bar-inner {
+            width: 1000px;
+            margin: 0 auto;
+            height: 30px;
+            /* 实验任务2-3：使用line-height实现文字垂直居中 */
+            /* 提示：line-height的值与height相同 */
+            /* 【请在此处填写代码】 */
+			line-height: 30px;
+            text-align: right;
+        }
+        
+        /* ==================== 超链接模块：顶部链接样式 ==================== */
+        .top-bar a {
+            /* 实验任务3-1：设置链接默认状态文字颜色为白色#fff */
+            /* 【请在此处填写代码】 */
+			color: #fff;
+            /* 实验任务3-2：设置链接默认状态无下划线 */
+            /* 提示：使用text-decoration:none */
+            /* 【请在此处填写代码】 */
+			text-decoration: none;
+            margin: 0 8px;
+        }
+        
+        .top-bar a:hover {
+            /* 实验任务3-3：设置鼠标悬停状态显示下划线 */
+            /* 【请在此处填写代码】 */
+			text-decoration: underline;
+        }
+        
+        .top-bar a:visited {
+            /* 实验任务3-4：设置访问过的链接颜色仍为白色#fff */
+            /* 【请在此处填写代码】 */
+			color: #fff;
+        }
+        
+        .top-bar span {
+            /* 实验任务2-4：设置分隔符颜色为白色 */
+            /* 【请在此处填写代码】 */
+            color: #fff;
+        }
+        
+        /* ==================== 头部区域：背景 + 文字 ==================== */
+        .header {
+            width: 100%;
+            height: 80px;
+            /* 实验任务4-1：设置背景为线性渐变，从#0077dd到#0066cc */
+            /* 提示：使用background: linear-gradient(to bottom, #0077dd, #0066cc) */
+            /* 【请在此处填写代码】 */
+			background: linear-gradient(to bottom, #0077dd, #0066cc);
+        }
+        
+        .header-inner {
+            width: 1000px;
+            margin: 0 auto;
+            height: 80px;
+            position: relative;
+        }
+        
+        .logo {
+            position: absolute;
+            left: 0;
+            top: 15px;
+        }
+        
+        .logo img {
+            float: left;
+            margin-right: 10px;
+        }
+        
+        .logo-text {
+            float: left;
+            /* 实验任务4-2：设置Logo区域所有文字颜色为白色 */
+            /* 【请在此处填写代码】 */
+            color: #fff;
+        }
+        
+        .logo-text h1 {
+            /* 实验任务4-3：设置主标题字体大小为20px */
+            /* 【请在此处填写代码】 */
+            font-size: 20px;
+            /* 实验任务4-4：设置字体加粗 */
+            /* 【请在此处填写代码】 */
+			font-weight: bold;
+            /* 实验任务4-5：设置行高为30px */
+            /* 【请在此处填写代码】 */
+            line-height: 30px;
+        }
+        
+        .logo-text p {
+            /* 实验任务4-6：设置副标题字体大小为12px */
+            /* 【请在此处填写代码】 */
+            font-size: 12px;
+            /* 实验任务4-7：设置副标题颜色为浅蓝色#cce5ff */
+            /* 【请在此处填写代码】 */
+            color: #cce5ff;
+        }
+        
+        /* ==================== 导航菜单：背景 + 超链接 ==================== */
+        .nav {
+            width: 100%;
+            height: 40px;
+            /* 实验任务5-1：设置背景颜色为#0055aa */
+            /* 【请在此处填写代码】 */
+			background-color: #0055aa;
+            border-top: 1px solid #0066cc;
+        }
+        
+        .nav-inner {
+            width: 1050px;
+            margin: 0 auto;
+        }
+        
+        .nav ul {
+            list-style: none;
+        }
+        
+        .nav li {
+            float: left;
+            position: relative;
+        }
+        
+        .nav li a {
+            display: block;
+            padding: 0 35px;
+            height: 40px;
+            /* 实验任务5-2：使用line-height实现文字垂直居中 */
+            /* 【请在此处填写代码】 */
+            line-height: 40px;
+            /* 实验任务5-3：设置导航链接默认颜色为白色 */
+            /* 【请在此处填写代码】 */
+            color: #fff;
+            /* 实验任务5-4：设置导航链接无下划线 */
+            /* 【请在此处填写代码】 */
+			text-decoration: none;
+            /* 实验任务5-5：设置导航文字大小为14px */
+            /* 【请在此处填写代码】 */
+            font-size: 14px;
+            border-right: 1px solid #004488;
+        }
+        
+        .nav li a:hover, .nav li a.active {
+            /* 实验任务5-6：设置鼠标悬停和当前页的背景颜色为#004488 */
+            /* 【请在此处填写代码】 */
+            background-color: #004488;
+        }
+        
+        /* ==================== Banner区域：背景 + 文字 ==================== */
+        .banner {
+            width: 100%;
+            height: 300px;
+            /* 实验任务6-1：设置背景图片为img/b11.jpeg，居中显示，不重复 */
+            /* 提示：使用background-image, background-position, background-repeat */
+            /* 【请在此处填写代码】 */
+            background-image: url(img/b1.jpg);
+			background-position: center;
+			background-repeat: no-repeat;
+            /* 实验任务6-2：设置背景图片覆盖整个区域 */
+            /* 提示：使用background-size: cover */
+            /* 【请在此处填写代码】 */
+            background-size: cover;
+            position: relative;
+        }
+        
+        .banner-inner {
+            width: 1000px;
+            margin: 0 auto;
+            height: 300px;
+            position: relative;
+        }
+        
+        .banner-content {
+            position: absolute;
+            right: 50px;
+            top: 60px;
+            width: 400px;
+            /* 实验任务6-3：设置文字右对齐 */
+            /* 【请在此处填写代码】 */
+			text-align: right;
+            /* 实验任务6-4：设置文字颜色为白色 */
+            /* 【请在此处填写代码】 */
+            color: #fff;
+        }
+        
+        .banner-content h2 {
+            /* 实验任务6-5：设置主标题字体大小为36px */
+            /* 【请在此处填写代码】 */
+            font-size: 36px;
+            /* 实验任务6-6：设置底部间距为10px */
+            /* 【请在此处填写代码】 */
+			padding-bottom: 10px;
+            /* 实验任务6-7：设置文字阴影：水平2px，垂直2px，模糊4px，颜色rgba(0,0,0,0.3) */
+            /* 【请在此处填写代码】 */
+			text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .banner-content .version {
+            display: inline-block;
+            /* 实验任务6-8：设置背景颜色为#ff6600 */
+            /* 【请在此处填写代码】 */
+            background-color: #f60;
+            /* 实验任务6-9：设置文字颜色为白色 */
+            /* 【请在此处填写代码】 */
+            color: #fff;
+            padding: 5px 15px;
+            border-radius: 20px;
+            /* 实验任务6-10：设置文字大小为14px */
+            /* 【请在此处填写代码】 */
+            font-size: 14px;
+            /* 实验任务6-11：设置底部间距为15px */
+            /* 【请在此处填写代码】 */
+            padding-bottom: 15px;
+        }
+        
+        .banner-content p {
+            /* 实验任务6-12：设置段落文字大小为16px */
+            /* 【请在此处填写代码】 */
+            font-size: 16px;
+            /* 实验任务6-13：设置行高为1.8 */
+            /* 【请在此处填写代码】 */
+            line-height: 1.8;
+            /* 实验任务6-14：设置文字阴影：水平1px，垂直1px，模糊2px，颜色rgba(0,0,0,0.3) */
+            /* 【请在此处填写代码】 */
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+        
+        .banner-dots {
+            position: absolute;
+            bottom: 20px;
+            right: 50px;
+        }
+        
+        /* ==================== 主体内容区结构（无需修改） ==================== */
+        .main {
+            width: 1000px;
+            margin: 20px auto;
+            overflow: hidden;
+        }
+        
+        .company-intro {
+            float: left;
+            width: 650px;
+            /* 实验任务7-1：设置背景颜色为白色#fff */
+            /* 【请在此处填写代码】 */
+            background-color: #fff;
+            border: 1px solid #ddd;
+        }
+        
+        .case-show {
+            float: right;
+            width: 330px;
+            /* 实验任务7-2：设置背景颜色为白色#fff */
+            /* 【请在此处填写代码】 */
+            background-color: #fff;
+            border: 1px solid #ddd;
+        }
+        
+        /* ==================== 区块标题：背景 + 文字 ==================== */
+        .section-header {
+            height: 35px;
+            /* 实验任务7-3：设置背景为线性渐变，从#0099ff到#0077dd */
+            /* 【请在此处填写代码】 */
+            background: linear-gradient(to bottom, #09f, #07d);
+            /* 实验任务7-4：使用line-height实现文字垂直居中 */
+            /* 【请在此处填写代码】 */
+            line-height: 35px;
+            padding: 0 15px;
+            /* 实验任务7-5：设置文字颜色为白色 */
+            /* 【请在此处填写代码】 */
+            color: #fff;
+            /* 实验任务7-6：设置文字大小为14px */
+            /* 【请在此处填写代码】 */
+            font-size: 14px;
+            /* 实验任务7-7：设置文字加粗 */
+            /* 【请在此处填写代码】 */
+            font-weight: bold;
+            position: relative;
+        }
+        
+        .section-header .more {
+            position: absolute;
+            right: 15px;
+            top: 0;
+            /* 实验任务7-8：设置"更多"链接文字大小为12px */
+            /* 【请在此处填写代码】 */
+            font-size: 12px;
+            /* 实验任务7-9：设置字体粗细为normal（取消加粗） */
+            /* 【请在此处填写代码】 */
+            font-weight: normal;
+        }
+        
+        /* ==================== 超链接模块：区块标题链接 ==================== */
+        .section-header .more a {
+            /* 实验任务8-1：设置链接默认颜色为白色 */
+            /* 【请在此处填写代码】 */
+            color: #fff;
+            /* 实验任务8-2：设置链接默认无下划线 */
+            /* 【请在此处填写代码】 */
+            text-decoration: none;
+        }
+        
+        .section-header .more a:hover {
+            /* 实验任务8-3：设置鼠标悬停时显示下划线 */
+            /* 【请在此处填写代码】 */
+            text-decoration: underline;
+        }
+        
+        /* ==================== 公司简介内容：文字 ==================== */
+        .intro-content {
+            height: 240px;
+            padding: 20px;
+            overflow: hidden;
+        }
+        
+        .intro-img {
+            float: left;
+            width: 200px;
+            height: 150px;
+            margin-right: 20px;
+            border: 1px solid #ddd;
+        }
+        
+        .intro-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .intro-text {
+            overflow: hidden;
+        }
+        
+        .intro-text h3 {
+            /* 实验任务9-1：设置小标题字体大小为14px */
+            /* 【请在此处填写代码】 */
+            font-size: 14px;
+            /* 实验任务9-2：设置小标题颜色为蓝色#0066cc */
+            /* 【请在此处填写代码】 */
+            color: #06c;
+            /* 实验任务9-3：设置底部间距为10px */
+            /* 【请在此处填写代码】 */
+            padding-bottom: 10px;
+        }
+        
+        .intro-text p {
+            /* 实验任务9-4：设置正文行高为1.8 */
+            /* 【请在此处填写代码】 */
+            line-height: 1.8;
+            /* 实验任务9-5：设置正文颜色为灰色#666 */
+            /* 【请在此处填写代码】 */
+            color: #666;
+            /* 实验任务9-6：设置首行缩进2em */
+            /* 【请在此处填写代码】 */
+            text-indent: 2em;
+            /* 实验任务9-7：设置底部间距为15px */
+            /* 【请在此处填写代码】 */
+            padding-bottom: 15px;
+        }
+        
+        /* ==================== 案例列表：文字 ==================== */
+        .case-list {
+            height: 240px;
+            padding: 15px;
+        }
+        
+        .case-item {
+            overflow: hidden;
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px dashed #ddd;
+        }
+        
+        .case-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+        
+        .case-img {
+            float: left;
+            width: 100px;
+            height: 75px;
+            margin-right: 15px;
+            border: 1px solid #ddd;
+        }
+        
+        .case-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .case-info {
+            overflow: hidden;
+        }
+        
+        .case-info h4 {
+            /* 实验任务10-1：设置案例标题字体大小为13px */
+            /* 【请在此处填写代码】 */
+            font-size: 13px;
+            /* 实验任务10-2：设置案例标题颜色为#333 */
+            /* 【请在此处填写代码】 */
+            color: #333;
+            /* 实验任务10-3：设置底部间距为8px */
+            /* 【请在此处填写代码】 */
+            padding-bottom: 8px;
+        }
+        
+        .case-info p {
+            /* 实验任务10-4：设置案例描述字体大小为12px */
+            /* 【请在此处填写代码】 */
+            font-size: 12px;
+            /* 实验任务10-5：设置案例描述颜色为#999 */
+            /* 【请在此处填写代码】 */
+            color: #999;
+            /* 实验任务10-6：设置行高为1.6 */
+            /* 【请在此处填写代码】 */
+            line-height: 1.6;
+        }
+        
+        /* ==================== 页脚：背景 + 超链接 + 文字 ==================== */
+        .footer {
+            width: 100%;
+            /* 实验任务11-1：设置背景颜色为#0066cc */
+            /* 【请在此处填写代码】 */
+            background-color: #06c;
+            margin-top: 30px;
+            padding: 20px 0;
+        }
+        
+        .footer-inner {
+            width: 1000px;
+            margin: 0 auto;
+            /* 实验任务11-2：设置文字居中对齐 */
+            /* 【请在此处填写代码】 */
+            text-align: center;
+        }
+        
+        .footer-links {
+            margin-bottom: 15px;
+        }
+        
+        /* ==================== 超链接模块：页脚链接 ==================== */
+        .footer-links a {
+            /* 实验任务12-1：设置链接默认颜色为白色 */
+            /* 【请在此处填写代码】 */
+            color: #fff;
+            /* 实验任务12-2：设置链接默认无下划线 */
+            /* 【请在此处填写代码】 */
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        
+        .footer-links a:hover {
+            /* 实验任务12-3：设置鼠标悬停时显示下划线 */
+            /* 【请在此处填写代码】 */
+            text-decoration: underline;
+        }
+        
+        .footer-links a:active {
+            /* 实验任务12-4：设置鼠标点击瞬间（激活状态）颜色为#ff6600 */
+            /* 【请在此处填写代码】 */
+            color: #f60;
+        }
+        
+        .footer-links span {
+            /* 实验任务11-3：设置分隔符颜色为#88bbee */
+            /* 【请在此处填写代码】 */
+            color: #8be;
+        }
+        
+        .footer-info {
+            /* 实验任务11-4：设置版权信息行高为1.8 */
+            /* 【请在此处填写代码】 */
+            line-height: 1.8;
+            /* 实验任务11-5：设置版权信息颜色为#cce5ff */
+            /* 【请在此处填写代码】 */
+            color: #cce5ff;
+        }
+        
+        .footer-info p {
+            /* 实验任务11-6：设置段落间距为5px 0（上下5px，左右0） */
+            /* 【请在此处填写代码】 */
+			padding: 5px 0 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部工具栏 -->
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="#">设为首页</a>
+            <span>|</span>
+            <a href="#">收藏本站</a>
+            <span>|</span>
+            <a href="#">繁体中文</a>
+            <span>|</span>
+            <a href="#">WAP</a>
+            <span>|</span>
+            <a href="#">English</a>
+            <span>|</span>
+            <a href="#">我的订单</a>
+        </div>
+    </div>
+    
+    <!-- 头部 -->
+    <div class="header">
+        <div class="header-inner">
+            <div class="logo">
+                <img src="img/Logo.png" alt="Logo" width="149" height="50">
+                <div class="logo-text">
+                    <h1>智创科技</h1>
+                    <p>INNOVATION TECH</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 导航 -->
+    <div class="nav">
+        <div class="nav-inner">
+            <ul>
+                <li><a href="index.html" class="active">网站首页</a></li>
+                <li><a href="../新建文件夹/about.html">关于我们</a></li>
+                <li><a href="news.html">新闻资讯</a></li>
+                <li><a href="../新建文件夹/products.html">产品展示</a></li>
+                <li><a href="../新建文件夹/download.html">下载中心</a></li>
+                <li><a href="../新建文件夹/cases.html">客户案例</a></li>
+                <li><a href="../新建文件夹/jobs.html">招贤纳士</a></li>
+                <li><a href="../新建文件夹/contact.html">联系我们</a></li>
+            </ul>
+        </div>
+    </div>
+    
+    <!-- Banner -->
+    <div class="banner">
+        <div class="banner-inner">
+            <div class="banner-content">
+                <span class="version">免费体验</span>
+                <h2>智创科技企业管理系统 V5.0</h2>
+                <p>专业的设计团队、强大的系统后台<br>为您打造最专业的企业信息展示平台！</p>
+            </div>
+            <div class="banner-dots">
+                <span class="active"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 主体内容 -->
+    <div class="main">
+        <!-- 公司简介 -->
+        <div class="company-intro">
+            <div class="section-header">
+                公司简介
+                <span class="more"><a href="../新建文件夹/about.html">MORE+</a></span>
+            </div>
+            <div class="intro-content">
+                <div class="intro-img">
+                    <img src="img/company.jpg" alt="公司环境">
+                </div>
+                <div class="intro-text">
+                    <h3>关于"为合作伙伴创造价值"</h3>
+                    <p>智创科技认为客户、供应商、公司股东、公司员工等一切和自身有合作关系的单位和个人都是自己的合作伙伴，并只有通过努力为合作伙伴创造价值，才能体现自身的价值并获得发展和成功。</p>
+                    
+                    <h3>关于"诚实、宽容、创新、服务"</h3>
+                    <p>智创科技认为诚信是一切合作的基础，宽容是解决问题的前提，创新是发展事业的利器，服务是创造价值的根本。我们始终坚持技术创新，为客户提供最优质的数字化解决方案。</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 案例展示 -->
+        <div class="case-show">
+            <div class="section-header">
+                成功案例
+                <span class="more"><a href="../新建文件夹/cases.html">更多>></a></span>
+            </div>
+            <div class="case-list">
+                <div class="case-item">
+                    <div class="case-img">
+                        <img src="img/database.jpg">
+                    </div>
+                    <div class="case-info">
+                        <h4>智慧数据中心建设</h4>
+                        <p>为某大型互联网企业打造的高可用数据中心解决方案，实现99.99%的稳定运行...</p>
+                    </div>
+                </div>
+                <div class="case-item">
+                    <div class="case-img">
+                        <img src="img/smart city.jpeg">
+                    </div>
+                    <div class="case-info">
+                        <h4>城市智慧交通系统</h4>
+                        <p>基于AI技术的城市交通管理平台，有效提升道路通行效率30%以上...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 页脚 -->
+    <div class="footer">
+        <div class="footer-inner">
+            <div class="footer-links">
+                <a href="#">公司动态</a>
+                <span>|</span>
+                <a href="#">在线留言</a>
+                <span>|</span>
+                <a href="#">在线反馈</a>
+                <span>|</span>
+                <a href="#">友情链接</a>
+                <span>|</span>
+                <a href="#">会员中心</a>
+                <span>|</span>
+                <a href="#">站内搜索</a>
+                <span>|</span>
+                <a href="#">网站地图</a>
+                <span>|</span>
+                <a href="#">网站管理</a>
+            </div>
+            <div class="footer-info">
+                <p>智创科技 版权所有 2008-2026 浙ICP备88888888号</p>
+                <p>电话：0571-12345678 12345678 QQ:88888888 999999 Email:service@innovtech.cn</p>
+                <p>地址：浙江省杭州市西湖区科技园区创新大厦18层</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
